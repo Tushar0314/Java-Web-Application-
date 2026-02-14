@@ -25,8 +25,6 @@ Includes pages for registration/login and basic session-based flow.
 2. Configure your server (Tomcat/GlassFish).
 3. Right-click project → **Run**.
 
-## Screenshots
-_Add screenshots here (see section 4 below)._
 
 ## Author
 **Tushar Bhaliya**  
