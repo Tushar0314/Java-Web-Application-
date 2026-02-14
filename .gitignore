@@ -1,0 +1,10 @@
+build/
+dist/
+nbproject/private/
+zulu*/
+*.tar
+*.tar.gz
+*.zip
+*.jar
+*.war
+*.class
